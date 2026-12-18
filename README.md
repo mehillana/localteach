@@ -1,6 +1,6 @@
 # LocalTeach
 
-**LocalTeach** is an open, bilingual (**Català / English**) classroom platform designed for GitHub Pages where **anyone can create, share, and join classes regardless of profile**, with nature photography, frosted glassmorphism, crisp white accents, and universal cross-device sync codes.
+**LocalTeach** is an open, bilingual (**Català / English**) classroom platform that runs entirely in the browser, where **anyone can create, share, and join classes regardless of profile**, with nature photography, frosted glassmorphism, crisp white accents, and universal cross-device sync codes.
 
 ## Features / Funcionalitats
 
@@ -19,11 +19,16 @@
   - **Avaluacions i Rúbriques / Gradebook** with rubric criterion evaluator, `tabular-nums` grade matrix, and CSV export.
   - **Nature Focus Timer & Notes** built right into every classroom.
 
-## Deploy to GitHub Pages / Publicació a GitHub Pages
+🌐 **[localteach.mehillana.cat](https://localteach.mehillana.cat)**
 
-1. Create a new GitHub repository and push this project to the `main` branch.
-2. In your GitHub repository, open **Settings → Pages → Build and deployment → Source** and select **GitHub Actions**.
-3. The included `.github/workflows/deploy.yml` workflow builds `dist/` automatically and publishes your app to `https://<username>.github.io/<repo>/`.
+## Publishing / Publicació
+
+```bash
+npm install
+npm run build
+```
+
+The `dist/` folder is a static site that can be served from any web server. / La carpeta `dist/` és una web estàtica que es pot servir des de qualsevol servidor web.
 
 ## Local Development
 

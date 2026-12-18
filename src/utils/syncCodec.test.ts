@@ -87,7 +87,7 @@ test('encodeClassShareCode and decodeClassShareCode round-trip catalan unicode c
 
 test('extractSyncToken parses #join= URL links cleanly', () => {
   const token = encodeClassShareCode(sampleClassroom);
-  const url = `https://user.github.io/localteach/#join=${encodeURIComponent(token)}`;
+  const url = `https://localteach.example.cat/#join=${encodeURIComponent(token)}`;
   assert.equal(extractSyncToken(url), token);
   const decodedFromUrl = decodeClassShareCode(url);
   assert.equal(decodedFromUrl?.code, 'LT-ECO1');
