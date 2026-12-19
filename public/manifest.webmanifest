@@ -1,0 +1,32 @@
+{
+  "id": "./",
+  "name": "LocalTeach",
+  "short_name": "LocalTeach",
+  "description": "LocalTeach és una plataforma educativa oberta i bilingüe (català/anglès) amb perfils locals, codis universals multi-dispositiu, tasques, qüestionaris, exàmens i avaluacions.",
+  "lang": "ca",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#0f494d",
+  "background_color": "#0f333e",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
