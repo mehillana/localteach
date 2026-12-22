@@ -19,7 +19,7 @@
   - **Avaluacions i Rúbriques / Gradebook** with rubric criterion evaluator, `tabular-nums` grade matrix, and CSV export.
   - **Nature Focus Timer & Notes** built right into every classroom.
 
-🌐 **[localteach.mehillana.cat](https://localteach.mehillana.cat)**
+🌐 **[mehillana.github.io/localteach](https://mehillana.github.io/localteach/)**
 
 ## Publishing / Publicació
 
