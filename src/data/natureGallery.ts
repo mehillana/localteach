@@ -1,9 +1,9 @@
-import alpineLakeImg from '../assets/images/nature_alpine_lake_1795939997293.jpg';
-import ancientForestImg from '../assets/images/nature_ancient_forest_1795939997409.jpg';
-import coastalCliffsImg from '../assets/images/nature_coastal_cliffs_1795939999125.jpg';
-import nordicAuroraImg from '../assets/images/nature_nordic_aurora_1795940000154.jpg';
-import meadowWildflowersImg from '../assets/images/nature_meadow_wildflowers_1795940000330.jpg';
-import canyonWaterfallImg from '../assets/images/nature_canyon_waterfall_1795940000171.jpg';
+import alpineLakeImg from '../assets/images/nature_alpine_lake_1795939997293.webp';
+import ancientForestImg from '../assets/images/nature_ancient_forest_1795939997409.webp';
+import coastalCliffsImg from '../assets/images/nature_coastal_cliffs_1795939999125.webp';
+import nordicAuroraImg from '../assets/images/nature_nordic_aurora_1795940000154.webp';
+import meadowWildflowersImg from '../assets/images/nature_meadow_wildflowers_1795940000330.webp';
+import canyonWaterfallImg from '../assets/images/nature_canyon_waterfall_1795940000171.webp';
 import { NatureThemeId } from '../types/classroom';
 
 export interface NatureThemeMeta {
