@@ -569,6 +569,21 @@ export function WorkspaceView({
             </div>
           )}
 
+          {!activeProfile && selectedClass && (
+            <div className="glass-panel rounded-3xl p-8 md:p-12 text-center max-w-2xl mx-auto mt-8">
+              <UserPlus className="mx-auto mb-4 h-10 w-10 text-white" aria-hidden="true" />
+              <h1 className="text-2xl font-semibold text-white">{t(lang, 'classNeedsProfileTitle')}</h1>
+              <p className="mt-2.5 text-sm leading-relaxed text-white/80">{t(lang, 'classNeedsProfileDesc')}</p>
+              <button
+                type="button"
+                onClick={onOpenProfileModal}
+                className="mt-6 rounded-xl bg-white px-6 py-3 text-sm font-semibold text-slate-950 shadow-lg hover:bg-white/90 cursor-pointer"
+              >
+                {t(lang, 'createProfileAction')}
+              </button>
+            </div>
+          )}
+
           {/* VIEW 1: ALL CLASSES GRID */}
           {activeProfile && !selectedClass && section === 'classes' && (
             <div>

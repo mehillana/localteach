@@ -53,6 +53,8 @@ export const translations = {
     activeProfile: 'Perfil actiu',
     switchProfile: 'Canviar perfil',
     createNewProfile: 'Nou perfil',
+    classNeedsProfileTitle: 'Crea un perfil per entrar a la classe',
+    classNeedsProfileDesc: 'La classe ja és al teu espai. Crea un perfil (només es desa en aquest aparell) i en veuràs les activitats, els avisos i les notes.',
     noProfilesTitle: 'Comença creant el teu primer perfil',
     noProfilesDesc:
       'No hi ha dades predefinides. Crea un perfil local (docent, estudiant o lliure) per crear classes o unir-te amb un codi universal.',
@@ -281,6 +283,8 @@ export const translations = {
     activeProfile: 'Active Profile',
     switchProfile: 'Switch Profile',
     createNewProfile: 'New Profile',
+    classNeedsProfileTitle: 'Create a profile to enter the class',
+    classNeedsProfileDesc: 'The class is already in your space. Create a profile (it is only saved on this device) to see its activities, announcements and grades.',
     noProfilesTitle: 'Start by creating your first profile',
     noProfilesDesc:
       'Everything starts clean with zero predefined data. Create a local profile to build classes or join one via universal code.',
