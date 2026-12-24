@@ -284,7 +284,7 @@ export function LandingPage({
                       onClick={() => onChangeTheme(theme.id)}
                       aria-label={title}
                       title={title}
-                      className={`group relative aspect-video overflow-hidden rounded-lg border transition-transform duration-150 cursor-pointer ${
+                      className={`group relative aspect-video min-h-6 overflow-hidden rounded-lg border transition-transform duration-150 cursor-pointer ${
                         selected
                           ? 'scale-105 border-2 border-white ring-2 ring-white/40'
                           : 'border-white/25 opacity-75 hover:opacity-100'

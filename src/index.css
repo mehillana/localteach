@@ -95,3 +95,8 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* Objectius tàctils d'almenys 24 px (WCAG 2.5.8) */
+@layer base {
+  nav a, footer a, footer button { min-height: 24px; display: inline-flex; align-items: center; }
+}
